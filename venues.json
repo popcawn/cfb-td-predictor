@@ -767,6 +767,14 @@
   "lon": -92.33407,
   "indoor": false
  },
+ "3839": {
+  "name": "MetLife Stadium",
+  "city": "East Rutherford",
+  "state": "NJ",
+  "lat": 40.83399,
+  "lon": -74.09709,
+  "indoor": false
+ },
  "3841": {
   "name": "Michie Stadium",
   "city": "West Point",
