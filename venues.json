@@ -1223,6 +1223,14 @@
   "lon": -90.07507,
   "indoor": false
  },
+ "4882": {
+  "name": "Hiram Bithorn Stadium",
+  "city": "San Juan",
+  "state": "",
+  "lat": 18.46633,
+  "lon": -66.10572,
+  "indoor": false
+ },
  "4899": {
   "name": "Walens Family Field at Fifth Third Stadium",
   "city": "Kennesaw",
@@ -1325,6 +1333,14 @@
   "state": "IL",
   "lat": 42.04114,
   "lon": -87.69006,
+  "indoor": false
+ },
+ "11946": {
+  "name": "Juan Ramón Loubriel Stadium",
+  "city": "Bayamon",
+  "state": "",
+  "lat": 18.39856,
+  "lon": -66.15572,
   "indoor": false
  }
 }
